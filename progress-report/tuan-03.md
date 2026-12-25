@@ -10,3 +10,10 @@ Phạm Võ Ngọc Hân · DX23TT12 · Khảo sát ý kiến sinh viên
 ## Bước tiếp theo
 
 Dùng kết quả tổng hợp để hiển thị bảng thống kê trong giao diện React.
+
+## Cập nhật ngày 25/12/2026
+
+- [`scr/kiem-tra-trung.mjs`](../scr/kiem-tra-trung.mjs) — Viết hàm tạo khóa định danh phản hồi `${surveyId}_${uid}`, kiểm tra giới hạn mỗi tài khoản chỉ gửi một lần cho mỗi khảo sát và kiểm tra đủ câu hỏi bắt buộc.
+- [`setup/vi-du-kiem-tra-trung.mjs`](../setup/vi-du-kiem-tra-trung.mjs) — Kiểm thử nộp lần đầu, chặn nộp trùng cùng tài khoản và báo thiếu câu hỏi bắt buộc.
+- [`setup/firestore.rules`](../setup/firestore.rules) — Bổ sung quy tắc bảo mật Cloud Firestore phân quyền Admin / Sinh viên và ràng buộc khóa phản hồi ở tầng cơ sở dữ liệu.
+- [`thesis/doc/DE_CUONG_DO_AN_PHAM_VO_NGOC_HAN.docx`](../thesis/doc/DE_CUONG_DO_AN_PHAM_VO_NGOC_HAN.docx) — Lưu bản đề cương đồ án vào thư mục tài liệu của kho lưu trữ.

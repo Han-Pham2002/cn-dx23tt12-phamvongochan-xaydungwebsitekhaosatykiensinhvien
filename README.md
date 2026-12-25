@@ -13,8 +13,9 @@ Dùng Node.js 18 trở lên. Mở terminal tại thư mục gốc của dự án
 
 ```sh
 node setup/vi-du-khao-sat.mjs
+node setup/vi-du-kiem-tra-trung.mjs
 ```
 
-Với câu hỏi về thời gian tư vấn học tập, có ba phiếu hợp lệ. Một sinh viên chọn buổi sáng (33,3%), hai sinh viên chọn buổi chiều (66,7%) và chưa có ai chọn buổi tối.
+Ví dụ thứ nhất tổng hợp số lượt và tỷ lệ phần trăm từng phương án. Ví dụ thứ hai kiểm tra khóa định danh `${surveyId}_${uid}`, chặn một tài khoản gửi trùng phiếu khảo sát và kiểm tra đủ câu bắt buộc.
 
-Xem [mã xử lý](scr/ket-qua.mjs), [dữ liệu và kiểm thử](setup/vi-du-khao-sat.mjs) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).
+Xem [tổng hợp kết quả](scr/ket-qua.mjs), [kiểm tra gửi trùng](scr/kiem-tra-trung.mjs), [Firestore Security Rules](setup/firestore.rules) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).

@@ -1,0 +1,62 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' ||
+        request.auth.token.email == 'admin@tvu.edu.vn'
+      );
+    }
+
+    // Collection users: thông tin tài khoản & phân quyền (admin / student)
+    match /users/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if isSignedIn() && (
+        isAdmin() ||
+        (request.auth.uid == uid && request.resource.data.role == 'student') ||
+        (request.auth.uid == uid && request.auth.token.email == 'admin@tvu.edu.vn')
+      );
+      allow update: if isAdmin() || (
+        isSignedIn() &&
+        request.auth.uid == uid &&
+        request.resource.data.role == resource.data.role
+      );
+      allow delete: if isAdmin();
+    }
+
+    // Collection surveys: danh sách đợt khảo sát
+    match /surveys/{surveyId} {
+      allow read: if isSignedIn();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Collection questions: câu hỏi và phương án trả lời của từng đợt khảo sát
+    match /questions/{questionId} {
+      allow read: if isSignedIn();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Collection responses: định danh document là "${surveyId}_${uid}"
+    // Chặn tuyệt đối việc 1 tài khoản gửi nhiều hơn 1 phiếu cho cùng 1 đợt khảo sát.
+    match /responses/{responseId} {
+      allow read: if isSignedIn();
+
+      allow create: if isAdmin() || (
+        isSignedIn() &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.surveyId is string &&
+        responseId == request.resource.data.surveyId + '_' + request.auth.uid &&
+        !exists(/databases/$(database)/documents/responses/$(responseId)) &&
+        get(/databases/$(database)/documents/surveys/$(request.resource.data.surveyId)).data.status == 'open'
+      );
+
+      // Sinh viên không được sửa hoặc xóa phiếu đã gửi; chỉ Admin được phép (phục vụ khôi phục/xóa đợt)
+      allow update, delete: if isAdmin();
+    }
+  }
+}

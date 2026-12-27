@@ -14,8 +14,9 @@ Dùng Node.js 18 trở lên. Mở terminal tại thư mục gốc của dự án
 ```sh
 node setup/vi-du-khao-sat.mjs
 node setup/vi-du-kiem-tra-trung.mjs
+node setup/vi-du-sao-luu.mjs
 ```
 
-Ví dụ thứ nhất tổng hợp số lượt và tỷ lệ phần trăm từng phương án. Ví dụ thứ hai kiểm tra khóa định danh `${surveyId}_${uid}`, chặn một tài khoản gửi trùng phiếu khảo sát và kiểm tra đủ câu bắt buộc.
+Ba ví dụ kiểm tra tổng hợp số lượt/tỷ lệ chọn, chống gửi trùng theo khóa `${surveyId}_${uid}`, và đóng gói/kiểm tra toàn vẹn dữ liệu sao lưu JSON.
 
-Xem [tổng hợp kết quả](scr/ket-qua.mjs), [kiểm tra gửi trùng](scr/kiem-tra-trung.mjs), [Firestore Security Rules](setup/firestore.rules) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).
+Xem [tổng hợp kết quả](scr/ket-qua.mjs), [kiểm tra gửi trùng](scr/kiem-tra-trung.mjs), [sao lưu & phục hồi](scr/sao-luu.mjs), [Firestore Security Rules](setup/firestore.rules) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).

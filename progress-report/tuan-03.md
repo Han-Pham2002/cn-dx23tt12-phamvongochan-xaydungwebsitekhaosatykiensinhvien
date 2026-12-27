@@ -17,3 +17,8 @@ Dùng kết quả tổng hợp để hiển thị bảng thống kê trong giao 
 - [`setup/vi-du-kiem-tra-trung.mjs`](../setup/vi-du-kiem-tra-trung.mjs) — Kiểm thử nộp lần đầu, chặn nộp trùng cùng tài khoản và báo thiếu câu hỏi bắt buộc.
 - [`setup/firestore.rules`](../setup/firestore.rules) — Bổ sung quy tắc bảo mật Cloud Firestore phân quyền Admin / Sinh viên và ràng buộc khóa phản hồi ở tầng cơ sở dữ liệu.
 - [`thesis/doc/DE_CUONG_DO_AN_PHAM_VO_NGOC_HAN.docx`](../thesis/doc/DE_CUONG_DO_AN_PHAM_VO_NGOC_HAN.docx) — Lưu bản đề cương đồ án vào thư mục tài liệu của kho lưu trữ.
+
+## Chốt tuần 3 (27/12/2026)
+
+- [`scr/sao-luu.mjs`](../scr/sao-luu.mjs) — Viết hàm đóng gói tệp JSON sao lưu 4 collection (`users`, `surveys`, `questions`, `responses`) và kiểm tra tính toàn vẹn dữ liệu trước khi phục hồi.
+- [`setup/vi-du-sao-luu.mjs`](../setup/vi-du-sao-luu.mjs) — Kiểm thử xuất/khôi phục gói JSON hợp lệ, chặn gói thiếu bảng và chặn phản hồi tham chiếu đợt khảo sát không tồn tại.

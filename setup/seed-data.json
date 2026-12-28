@@ -1,0 +1,848 @@
+{
+  "metadata": {
+    "app": "TVU Survey - Website Khảo sát Ý kiến Sinh viên",
+    "version": "1.0.0",
+    "exportedAt": "2026-12-22T07:00:00.000Z",
+    "source": "seed-default",
+    "description": "Dữ liệu mẫu chuẩn cho 4 đợt khảo sát sinh viên Trường Đại học Trà Vinh"
+  },
+  "collections": {
+    "users": [
+      {
+        "uid": "admin_01",
+        "email": "admin@tvu.edu.vn",
+        "displayName": "Quản trị viên TVU",
+        "studentId": "QT001",
+        "className": "Phòng Đảm bảo Chất lượng",
+        "role": "admin",
+        "createdAt": "2026-12-01T08:00:00.000Z"
+      },
+      {
+        "uid": "sv_01",
+        "email": "sv01@tvu.edu.vn",
+        "displayName": "Phạm Võ Ngọc Hân",
+        "studentId": "110123001",
+        "className": "DX23TT12",
+        "role": "student",
+        "createdAt": "2026-12-02T08:15:00.000Z"
+      },
+      {
+        "uid": "sv_02",
+        "email": "sv02@tvu.edu.vn",
+        "displayName": "Nguyễn Minh Khoa",
+        "studentId": "110123002",
+        "className": "DX23TT12",
+        "role": "student",
+        "createdAt": "2026-12-02T08:20:00.000Z"
+      },
+      {
+        "uid": "sv_03",
+        "email": "sv03@tvu.edu.vn",
+        "displayName": "Trần Thảo Vy",
+        "studentId": "110123003",
+        "className": "DX23TT12",
+        "role": "student",
+        "createdAt": "2026-12-02T08:25:00.000Z"
+      },
+      {
+        "uid": "sv_04",
+        "email": "sv04@tvu.edu.vn",
+        "displayName": "Lê Quốc Bảo",
+        "studentId": "110123004",
+        "className": "DA23TTB",
+        "role": "student",
+        "createdAt": "2026-12-03T09:00:00.000Z"
+      },
+      {
+        "uid": "sv_05",
+        "email": "sv05@tvu.edu.vn",
+        "displayName": "Võ Thị Mỹ Linh",
+        "studentId": "110123005",
+        "className": "DA23TTB",
+        "role": "student",
+        "createdAt": "2026-12-03T09:10:00.000Z"
+      },
+      {
+        "uid": "sv_06",
+        "email": "sv06@tvu.edu.vn",
+        "displayName": "Huỳnh Gia Huy",
+        "studentId": "110123006",
+        "className": "DA22TTA",
+        "role": "student",
+        "createdAt": "2026-12-04T10:00:00.000Z"
+      },
+      {
+        "uid": "sv_07",
+        "email": "sv07@tvu.edu.vn",
+        "displayName": "Đặng Ngọc Ánh",
+        "studentId": "110123007",
+        "className": "DA22TTA",
+        "role": "student",
+        "createdAt": "2026-12-04T10:15:00.000Z"
+      },
+      {
+        "uid": "sv_08",
+        "email": "sv08@tvu.edu.vn",
+        "displayName": "Bùi Hoàng Nam",
+        "studentId": "110123008",
+        "className": "DX23TT11",
+        "role": "student",
+        "createdAt": "2026-12-05T11:00:00.000Z"
+      },
+      {
+        "uid": "sv_09",
+        "email": "sv09@tvu.edu.vn",
+        "displayName": "Phan Thị Hồng Nhung",
+        "studentId": "110123009",
+        "className": "DX23TT11",
+        "role": "student",
+        "createdAt": "2026-12-05T11:15:00.000Z"
+      },
+      {
+        "uid": "sv_10",
+        "email": "sv10@tvu.edu.vn",
+        "displayName": "Ngô Thanh Tùng",
+        "studentId": "110123010",
+        "className": "DX23TT12",
+        "role": "student",
+        "createdAt": "2026-12-06T08:00:00.000Z"
+      }
+    ],
+    "surveys": [
+      {
+        "id": "survey_giang_day",
+        "title": "Đánh giá chất lượng giảng dạy Học kỳ I (2026–2027)",
+        "description": "Khảo sát ý kiến sinh viên về phương pháp giảng dạy, giáo trình điện tử và sự tương tác của giảng viên trong các học phần chuyên ngành Công nghệ thông tin.",
+        "category": "Chất lượng giảng dạy",
+        "startDate": "2026-12-01",
+        "endDate": "2027-01-31",
+        "status": "open",
+        "createdBy": "admin_01",
+        "createdAt": "2026-12-01T08:30:00.000Z",
+        "updatedAt": "2026-12-18T10:00:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat",
+        "title": "Khảo sát cơ sở vật chất phòng học & phòng máy thực hành",
+        "description": "Đánh giá thực trạng máy tính, đường truyền mạng Wi-Fi, máy chiếu và không gian thực hành tại Khu I – Khoa Kỹ thuật và Công nghệ.",
+        "category": "Cơ sở vật chất",
+        "startDate": "2026-12-05",
+        "endDate": "2027-01-25",
+        "status": "open",
+        "createdBy": "admin_01",
+        "createdAt": "2026-12-05T09:00:00.000Z",
+        "updatedAt": "2026-12-19T14:00:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi",
+        "title": "Đánh giá hoạt động Đoàn – Hội sinh viên năm học 2026–2027",
+        "description": "Ghi nhận nhu cầu tham gia câu lạc bộ học thuật, hoạt động tình nguyện, hội thảo kỹ năng mềm và phong trào Sinh viên 5 tốt.",
+        "category": "Hoạt động Đoàn - Hội",
+        "startDate": "2026-12-10",
+        "endDate": "2027-02-10",
+        "status": "open",
+        "createdBy": "admin_01",
+        "createdAt": "2026-12-10T08:00:00.000Z",
+        "updatedAt": "2026-12-20T09:30:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien",
+        "title": "Khảo sát dịch vụ thư viện & hỗ trợ học tập (Đợt tháng 11)",
+        "description": "Tổng hợp đánh giá về không gian tự học, kho tài liệu số và dịch vụ tư vấn học vụ tại Trung tâm Học liệu – Thư viện Trường Đại học Trà Vinh.",
+        "category": "Dịch vụ học tập",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "status": "closed",
+        "createdBy": "admin_01",
+        "createdAt": "2026-11-01T08:00:00.000Z",
+        "updatedAt": "2026-12-01T07:00:00.000Z"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q_gd_1",
+        "surveyId": "survey_giang_day",
+        "order": 1,
+        "text": "Mức độ hài lòng chung của bạn về phương pháp giảng dạy của giảng viên?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Rất hài lòng" },
+          { "id": "opt_2", "label": "Hài lòng" },
+          { "id": "opt_3", "label": "Bình thường" },
+          { "id": "opt_4", "label": "Chưa hài lòng" }
+        ]
+      },
+      {
+        "id": "q_gd_2",
+        "surveyId": "survey_giang_day",
+        "order": 2,
+        "text": "Những hình thức hỗ trợ học tập nào bạn thấy hiệu quả nhất? (Có thể chọn nhiều)",
+        "type": "multiple",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Bài giảng slide & mã nguồn minh họa trên LMS" },
+          { "id": "opt_2", "label": "Thực hành đồ án theo nhóm tại phòng máy" },
+          { "id": "opt_3", "label": "Buổi giải đáp trực tuyến cuối tuần" },
+          { "id": "opt_4", "label": "Tài liệu tham khảo tiếng Việt cập nhật" }
+        ]
+      },
+      {
+        "id": "q_gd_3",
+        "surveyId": "survey_giang_day",
+        "order": 3,
+        "text": "Tần suất phản hồi và giải đáp thắc mắc của giảng viên qua LMS/Email?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Rất nhanh (trong vòng 24 giờ)" },
+          { "id": "opt_2", "label": "Kịp thời (1–2 ngày)" },
+          { "id": "opt_3", "label": "Chậm (trên 3 ngày)" },
+          { "id": "opt_4", "label": "Ít nhận được phản hồi" }
+        ]
+      },
+      {
+        "id": "q_gd_4",
+        "surveyId": "survey_giang_day",
+        "order": 4,
+        "text": "Góp ý cụ thể giúp nâng cao chất lượng giảng dạy học phần trong học kỳ tới:",
+        "type": "text",
+        "required": false,
+        "options": []
+      },
+
+      {
+        "id": "q_csvc_1",
+        "surveyId": "survey_co_so_vat_chat",
+        "order": 1,
+        "text": "Bạn đánh giá thế nào về cấu hình và tốc độ máy tính tại phòng thực hành?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Tốt, đáp ứng tốt lập trình & đồ họa" },
+          { "id": "opt_2", "label": "Khá, chạy ổn các công cụ cơ bản" },
+          { "id": "opt_3", "label": "Trung bình, đôi lúc còn chậm" },
+          { "id": "opt_4", "label": "Cần nâng cấp sớm" }
+        ]
+      },
+      {
+        "id": "q_csvc_2",
+        "surveyId": "survey_co_so_vat_chat",
+        "order": 2,
+        "text": "Hạng mục nào bạn mong muốn nhà trường ưu tiên nâng cấp nhất? (Chọn nhiều)",
+        "type": "multiple",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Tốc độ mạng Wi-Fi khu vực phòng học" },
+          { "id": "opt_2", "label": "Máy chiếu và hệ thống âm thanh" },
+          { "id": "opt_3", "label": "Ổ cắm điện cho laptop sinh viên" },
+          { "id": "opt_4", "label": "Điều hòa và ánh sáng phòng máy" }
+        ]
+      },
+      {
+        "id": "q_csvc_3",
+        "surveyId": "survey_co_so_vat_chat",
+        "order": 3,
+        "text": "Chất lượng kết nối Internet / Wi-Fi tại giảng đường hiện nay?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Ổn định, truy cập nhanh" },
+          { "id": "opt_2", "label": "Ổn định ở mức chấp nhận được" },
+          { "id": "opt_3", "label": "Chập chờn vào giờ cao điểm" },
+          { "id": "opt_4", "label": "Khó kết nối" }
+        ]
+      },
+      {
+        "id": "q_csvc_4",
+        "surveyId": "survey_co_so_vat_chat",
+        "order": 4,
+        "text": "Đề xuất khác về phòng học và trang thiết bị thực hành:",
+        "type": "text",
+        "required": false,
+        "options": []
+      },
+
+      {
+        "id": "q_dh_1",
+        "surveyId": "survey_doan_hoi",
+        "order": 1,
+        "text": "Mức độ phù hợp về thời gian tổ chức các hoạt động Đoàn – Hội hiện nay?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Rất phù hợp" },
+          { "id": "opt_2", "label": "Phù hợp" },
+          { "id": "opt_3", "label": "Đôi khi trùng lịch học" },
+          { "id": "opt_4", "label": "Chưa phù hợp" }
+        ]
+      },
+      {
+        "id": "q_dh_2",
+        "surveyId": "survey_doan_hoi",
+        "order": 2,
+        "text": "Bạn quan tâm nhất đến những nhóm hoạt động ngoại khóa nào? (Chọn nhiều)",
+        "type": "multiple",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Câu lạc bộ lập trình & Hackathon" },
+          { "id": "opt_2", "label": "Workshop kỹ năng mềm & CV xin việc" },
+          { "id": "opt_3", "label": "Chiến dịch tình nguyện Mùa hè xanh" },
+          { "id": "opt_4", "label": "Giải thể thao & giao lưu văn nghệ" }
+        ]
+      },
+      {
+        "id": "q_dh_3",
+        "surveyId": "survey_doan_hoi",
+        "order": 3,
+        "text": "Khung giờ bạn muốn tham gia buổi sinh hoạt chuyên đề / tư vấn học tập nhất?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Buổi sáng cuối tuần" },
+          { "id": "opt_2", "label": "Buổi chiều trong tuần" },
+          { "id": "opt_3", "label": "Buổi tối trực tuyến" }
+        ]
+      },
+      {
+        "id": "q_dh_4",
+        "surveyId": "survey_doan_hoi",
+        "order": 4,
+        "text": "Ý tưởng hoặc chủ đề hoạt động sinh viên bạn mong muốn tổ chức:",
+        "type": "text",
+        "required": false,
+        "options": []
+      },
+
+      {
+        "id": "q_tv_1",
+        "surveyId": "survey_thu_vien",
+        "order": 1,
+        "text": "Mức độ hài lòng của bạn về không gian tự học tại Thư viện TVU?",
+        "type": "single",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Rất hài lòng" },
+          { "id": "opt_2", "label": "Hài lòng" },
+          { "id": "opt_3", "label": "Bình thường" },
+          { "id": "opt_4", "label": "Chưa hài lòng" }
+        ]
+      },
+      {
+        "id": "q_tv_2",
+        "surveyId": "survey_thu_vien",
+        "order": 2,
+        "text": "Bạn thường sử dụng những dịch vụ nào tại Thư viện? (Chọn nhiều)",
+        "type": "multiple",
+        "required": true,
+        "options": [
+          { "id": "opt_1", "label": "Mượn giáo trình & sách chuyên ngành" },
+          { "id": "opt_2", "label": "Tra cứu học liệu số trực tuyến" },
+          { "id": "opt_3", "label": "Phòng học nhóm có bảng và màn hình" },
+          { "id": "opt_4", "label": "Khu vực tự học yên tĩnh" }
+        ]
+      },
+      {
+        "id": "q_tv_3",
+        "surveyId": "survey_thu_vien",
+        "order": 3,
+        "text": "Góp ý cải thiện dịch vụ thư viện và hỗ trợ học tập:",
+        "type": "text",
+        "required": false,
+        "options": []
+      }
+    ],
+    "responses": [
+      {
+        "id": "survey_giang_day_sv_01",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_01",
+        "userEmail": "sv01@tvu.edu.vn",
+        "userName": "Phạm Võ Ngọc Hân",
+        "studentId": "110123001",
+        "answers": {
+          "q_gd_1": "opt_1",
+          "q_gd_2": ["opt_1", "opt_2", "opt_3"],
+          "q_gd_3": "opt_1",
+          "q_gd_4": "Giảng viên hướng dẫn đồ án rất sát sao, tài liệu trên LMS rõ ràng và dễ theo dõi."
+        },
+        "submittedAt": "2026-12-12T09:15:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_02",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_02",
+        "userEmail": "sv02@tvu.edu.vn",
+        "userName": "Nguyễn Minh Khoa",
+        "studentId": "110123002",
+        "answers": {
+          "q_gd_1": "opt_2",
+          "q_gd_2": ["opt_1", "opt_2"],
+          "q_gd_3": "opt_2",
+          "q_gd_4": "Mong có thêm các bài tập thực hành gắn với dự án doanh nghiệp."
+        },
+        "submittedAt": "2026-12-12T10:30:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_03",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_03",
+        "userEmail": "sv03@tvu.edu.vn",
+        "userName": "Trần Thảo Vy",
+        "studentId": "110123003",
+        "answers": {
+          "q_gd_1": "opt_1",
+          "q_gd_2": ["opt_1", "opt_4"],
+          "q_gd_3": "opt_1",
+          "q_gd_4": "Phương pháp giảng dạy trực quan, dễ hiểu."
+        },
+        "submittedAt": "2026-12-13T08:45:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_04",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_04",
+        "userEmail": "sv04@tvu.edu.vn",
+        "userName": "Lê Quốc Bảo",
+        "studentId": "110123004",
+        "answers": {
+          "q_gd_1": "opt_2",
+          "q_gd_2": ["opt_2", "opt_3"],
+          "q_gd_3": "opt_2",
+          "q_gd_4": "Nên tăng thêm thời lượng thực hành ReactJS và cơ sở dữ liệu đám mây."
+        },
+        "submittedAt": "2026-12-14T14:00:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_05",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_05",
+        "userEmail": "sv05@tvu.edu.vn",
+        "userName": "Võ Thị Mỹ Linh",
+        "studentId": "110123005",
+        "answers": {
+          "q_gd_1": "opt_1",
+          "q_gd_2": ["opt_1", "opt_2", "opt_4"],
+          "q_gd_3": "opt_1",
+          "q_gd_4": "Rất thích các buổi demo sản phẩm trực tiếp trên lớp."
+        },
+        "submittedAt": "2026-12-15T15:20:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_06",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_06",
+        "userEmail": "sv06@tvu.edu.vn",
+        "userName": "Huỳnh Gia Huy",
+        "studentId": "110123006",
+        "answers": {
+          "q_gd_1": "opt_3",
+          "q_gd_2": ["opt_1", "opt_3"],
+          "q_gd_3": "opt_2",
+          "q_gd_4": "Một số bài giảng lý thuyết khá nhanh, cần thêm video ghi hình để ôn lại."
+        },
+        "submittedAt": "2026-12-16T09:05:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_07",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_07",
+        "userEmail": "sv07@tvu.edu.vn",
+        "userName": "Đặng Ngọc Ánh",
+        "studentId": "110123007",
+        "answers": {
+          "q_gd_1": "opt_1",
+          "q_gd_2": ["opt_2", "opt_4"],
+          "q_gd_3": "opt_1",
+          "q_gd_4": ""
+        },
+        "submittedAt": "2026-12-17T11:30:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_08",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_08",
+        "userEmail": "sv08@tvu.edu.vn",
+        "userName": "Bùi Hoàng Nam",
+        "studentId": "110123008",
+        "answers": {
+          "q_gd_1": "opt_2",
+          "q_gd_2": ["opt_1", "opt_2"],
+          "q_gd_3": "opt_2",
+          "q_gd_4": "Giảng viên thân thiện, luôn khuyến khích sinh viên đặt câu hỏi."
+        },
+        "submittedAt": "2026-12-18T16:10:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_09",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_09",
+        "userEmail": "sv09@tvu.edu.vn",
+        "userName": "Phan Thị Hồng Nhung",
+        "studentId": "110123009",
+        "answers": {
+          "q_gd_1": "opt_1",
+          "q_gd_2": ["opt_1", "opt_3", "opt_4"],
+          "q_gd_3": "opt_1",
+          "q_gd_4": "Đề nghị duy trì kênh hỏi đáp nhanh qua nhóm lớp và LMS."
+        },
+        "submittedAt": "2026-12-19T08:40:00.000Z"
+      },
+      {
+        "id": "survey_giang_day_sv_10",
+        "surveyId": "survey_giang_day",
+        "uid": "sv_10",
+        "userEmail": "sv10@tvu.edu.vn",
+        "userName": "Ngô Thanh Tùng",
+        "studentId": "110123010",
+        "answers": {
+          "q_gd_1": "opt_4",
+          "q_gd_2": ["opt_2"],
+          "q_gd_3": "opt_3",
+          "q_gd_4": "Cần thông báo lịch nộp bài tập lớn sớm hơn ít nhất 1 tuần."
+        },
+        "submittedAt": "2026-12-20T10:00:00.000Z"
+      },
+
+      {
+        "id": "survey_co_so_vat_chat_sv_03",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_03",
+        "userEmail": "sv03@tvu.edu.vn",
+        "userName": "Trần Thảo Vy",
+        "studentId": "110123003",
+        "answers": {
+          "q_csvc_1": "opt_2",
+          "q_csvc_2": ["opt_1", "opt_3"],
+          "q_csvc_3": "opt_3",
+          "q_csvc_4": "Phòng học buổi chiều đông nên Wi-Fi đôi lúc hơi chậm."
+        },
+        "submittedAt": "2026-12-13T10:15:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_04",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_04",
+        "userEmail": "sv04@tvu.edu.vn",
+        "userName": "Lê Quốc Bảo",
+        "studentId": "110123004",
+        "answers": {
+          "q_csvc_1": "opt_1",
+          "q_csvc_2": ["opt_3", "opt_4"],
+          "q_csvc_3": "opt_2",
+          "q_csvc_4": "Phòng máy mới chạy rất mượt, mong lắp thêm ổ cắm cho bàn giữa."
+        },
+        "submittedAt": "2026-12-14T11:20:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_05",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_05",
+        "userEmail": "sv05@tvu.edu.vn",
+        "userName": "Võ Thị Mỹ Linh",
+        "studentId": "110123005",
+        "answers": {
+          "q_csvc_1": "opt_2",
+          "q_csvc_2": ["opt_1", "opt_2"],
+          "q_csvc_3": "opt_3",
+          "q_csvc_4": "Một số máy chiếu cần vệ sinh thấu kính để hiển thị rõ mã nguồn hơn."
+        },
+        "submittedAt": "2026-12-15T13:05:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_06",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_06",
+        "userEmail": "sv06@tvu.edu.vn",
+        "userName": "Huỳnh Gia Huy",
+        "studentId": "110123006",
+        "answers": {
+          "q_csvc_1": "opt_3",
+          "q_csvc_2": ["opt_1", "opt_3", "opt_4"],
+          "q_csvc_3": "opt_3",
+          "q_csvc_4": "Cần nâng cấp RAM cho phòng thực hành 2 để chạy Docker ổn định hơn."
+        },
+        "submittedAt": "2026-12-16T14:45:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_07",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_07",
+        "userEmail": "sv07@tvu.edu.vn",
+        "userName": "Đặng Ngọc Ánh",
+        "studentId": "110123007",
+        "answers": {
+          "q_csvc_1": "opt_2",
+          "q_csvc_2": ["opt_1"],
+          "q_csvc_3": "opt_2",
+          "q_csvc_4": "Không gian phòng học sạch sẽ và thoáng mát."
+        },
+        "submittedAt": "2026-12-17T08:30:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_08",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_08",
+        "userEmail": "sv08@tvu.edu.vn",
+        "userName": "Bùi Hoàng Nam",
+        "studentId": "110123008",
+        "answers": {
+          "q_csvc_1": "opt_1",
+          "q_csvc_2": ["opt_2", "opt_3"],
+          "q_csvc_3": "opt_1",
+          "q_csvc_4": ""
+        },
+        "submittedAt": "2026-12-18T09:50:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_09",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_09",
+        "userEmail": "sv09@tvu.edu.vn",
+        "userName": "Phan Thị Hồng Nhung",
+        "studentId": "110123009",
+        "answers": {
+          "q_csvc_1": "opt_2",
+          "q_csvc_2": ["opt_1", "opt_3"],
+          "q_csvc_3": "opt_2",
+          "q_csvc_4": "Đề xuất bổ sung thêm điểm phát Wi-Fi ở hành lang tầng 3."
+        },
+        "submittedAt": "2026-12-19T15:10:00.000Z"
+      },
+      {
+        "id": "survey_co_so_vat_chat_sv_10",
+        "surveyId": "survey_co_so_vat_chat",
+        "uid": "sv_10",
+        "userEmail": "sv10@tvu.edu.vn",
+        "userName": "Ngô Thanh Tùng",
+        "studentId": "110123010",
+        "answers": {
+          "q_csvc_1": "opt_4",
+          "q_csvc_2": ["opt_1", "opt_2", "opt_3"],
+          "q_csvc_3": "opt_4",
+          "q_csvc_4": "Một vài máy bàn phím bị kẹt phím, mong kỹ thuật kiểm tra định kỳ."
+        },
+        "submittedAt": "2026-12-20T16:25:00.000Z"
+      },
+
+      {
+        "id": "survey_doan_hoi_sv_03",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_03",
+        "userEmail": "sv03@tvu.edu.vn",
+        "userName": "Trần Thảo Vy",
+        "studentId": "110123003",
+        "answers": {
+          "q_dh_1": "opt_1",
+          "q_dh_2": ["opt_1", "opt_2"],
+          "q_dh_3": "opt_2",
+          "q_dh_4": "Tổ chức thêm workshop hướng dẫn làm đồ án với Git & React."
+        },
+        "submittedAt": "2026-12-15T10:00:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_04",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_04",
+        "userEmail": "sv04@tvu.edu.vn",
+        "userName": "Lê Quốc Bảo",
+        "studentId": "110123004",
+        "answers": {
+          "q_dh_1": "opt_2",
+          "q_dh_2": ["opt_1", "opt_4"],
+          "q_dh_3": "opt_1",
+          "q_dh_4": "Cuộc thi lập trình Web mini cuối tuần rất bổ ích."
+        },
+        "submittedAt": "2026-12-16T11:10:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_05",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_05",
+        "userEmail": "sv05@tvu.edu.vn",
+        "userName": "Võ Thị Mỹ Linh",
+        "studentId": "110123005",
+        "answers": {
+          "q_dh_1": "opt_2",
+          "q_dh_2": ["opt_2", "opt_3"],
+          "q_dh_3": "opt_3",
+          "q_dh_4": "Mời cựu sinh viên chia sẻ kinh nghiệm phỏng vấn thực tập."
+        },
+        "submittedAt": "2026-12-17T14:20:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_06",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_06",
+        "userEmail": "sv06@tvu.edu.vn",
+        "userName": "Huỳnh Gia Huy",
+        "studentId": "110123006",
+        "answers": {
+          "q_dh_1": "opt_3",
+          "q_dh_2": ["opt_1", "opt_2", "opt_4"],
+          "q_dh_3": "opt_2",
+          "q_dh_4": "Nên thông báo lịch sự kiện trước ít nhất 5 ngày."
+        },
+        "submittedAt": "2026-12-18T16:30:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_07",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_07",
+        "userEmail": "sv07@tvu.edu.vn",
+        "userName": "Đặng Ngọc Ánh",
+        "studentId": "110123007",
+        "answers": {
+          "q_dh_1": "opt_1",
+          "q_dh_2": ["opt_2", "opt_3"],
+          "q_dh_3": "opt_1",
+          "q_dh_4": "Hoạt động Mùa hè xanh tổ chức rất ý nghĩa và chuyên nghiệp."
+        },
+        "submittedAt": "2026-12-19T09:15:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_08",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_08",
+        "userEmail": "sv08@tvu.edu.vn",
+        "userName": "Bùi Hoàng Nam",
+        "studentId": "110123008",
+        "answers": {
+          "q_dh_1": "opt_2",
+          "q_dh_2": ["opt_1"],
+          "q_dh_3": "opt_2",
+          "q_dh_4": ""
+        },
+        "submittedAt": "2026-12-20T13:40:00.000Z"
+      },
+      {
+        "id": "survey_doan_hoi_sv_09",
+        "surveyId": "survey_doan_hoi",
+        "uid": "sv_09",
+        "userEmail": "sv09@tvu.edu.vn",
+        "userName": "Phan Thị Hồng Nhung",
+        "studentId": "110123009",
+        "answers": {
+          "q_dh_1": "opt_1",
+          "q_dh_2": ["opt_2", "opt_4"],
+          "q_dh_3": "opt_3",
+          "q_dh_4": "Các buổi chia sẻ online buổi tối giúp sinh viên đi làm thêm dễ tham gia."
+        },
+        "submittedAt": "2026-12-21T19:00:00.000Z"
+      },
+
+      {
+        "id": "survey_thu_vien_sv_01",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_01",
+        "userEmail": "sv01@tvu.edu.vn",
+        "userName": "Phạm Võ Ngọc Hân",
+        "studentId": "110123001",
+        "answers": {
+          "q_tv_1": "opt_1",
+          "q_tv_2": ["opt_1", "opt_2", "opt_4"],
+          "q_tv_3": "Thư viện yên tĩnh, tra cứu học liệu số nhanh chóng."
+        },
+        "submittedAt": "2026-11-10T09:00:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_02",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_02",
+        "userEmail": "sv02@tvu.edu.vn",
+        "userName": "Nguyễn Minh Khoa",
+        "studentId": "110123002",
+        "answers": {
+          "q_tv_1": "opt_2",
+          "q_tv_2": ["opt_2", "opt_3"],
+          "q_tv_3": "Phòng học nhóm rất tiện lợi, mong mở thêm khung giờ tối mùa thi."
+        },
+        "submittedAt": "2026-11-12T14:20:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_03",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_03",
+        "userEmail": "sv03@tvu.edu.vn",
+        "userName": "Trần Thảo Vy",
+        "studentId": "110123003",
+        "answers": {
+          "q_tv_1": "opt_1",
+          "q_tv_2": ["opt_1", "opt_4"],
+          "q_tv_3": "Nhân viên thư viện hỗ trợ tìm tài liệu rất nhiệt tình."
+        },
+        "submittedAt": "2026-11-14T10:30:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_04",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_04",
+        "userEmail": "sv04@tvu.edu.vn",
+        "userName": "Lê Quốc Bảo",
+        "studentId": "110123004",
+        "answers": {
+          "q_tv_1": "opt_2",
+          "q_tv_2": ["opt_2", "opt_3", "opt_4"],
+          "q_tv_3": "Đề nghị bổ sung thêm đầu sách mới về React, Firebase và Cloud."
+        },
+        "submittedAt": "2026-11-16T15:10:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_05",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_05",
+        "userEmail": "sv05@tvu.edu.vn",
+        "userName": "Võ Thị Mỹ Linh",
+        "studentId": "110123005",
+        "answers": {
+          "q_tv_1": "opt_1",
+          "q_tv_2": ["opt_1", "opt_2"],
+          "q_tv_3": "Kho luận văn số rất hữu ích cho việc tham khảo viết đồ án."
+        },
+        "submittedAt": "2026-11-18T11:45:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_06",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_06",
+        "userEmail": "sv06@tvu.edu.vn",
+        "userName": "Huỳnh Gia Huy",
+        "studentId": "110123006",
+        "answers": {
+          "q_tv_1": "opt_3",
+          "q_tv_2": ["opt_3", "opt_4"],
+          "q_tv_3": "Mùa thi cuối kỳ khu tự học hơi kín chỗ."
+        },
+        "submittedAt": "2026-11-22T16:00:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_07",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_07",
+        "userEmail": "sv07@tvu.edu.vn",
+        "userName": "Đặng Ngọc Ánh",
+        "studentId": "110123007",
+        "answers": {
+          "q_tv_1": "opt_2",
+          "q_tv_2": ["opt_1", "opt_4"],
+          "q_tv_3": ""
+        },
+        "submittedAt": "2026-11-25T08:50:00.000Z"
+      },
+      {
+        "id": "survey_thu_vien_sv_08",
+        "surveyId": "survey_thu_vien",
+        "uid": "sv_08",
+        "userEmail": "sv08@tvu.edu.vn",
+        "userName": "Bùi Hoàng Nam",
+        "studentId": "110123008",
+        "answers": {
+          "q_tv_1": "opt_1",
+          "q_tv_2": ["opt_2", "opt_4"],
+          "q_tv_3": "Cơ sở vật chất thư viện hiện đại, mát mẻ."
+        },
+        "submittedAt": "2026-11-27T13:15:00.000Z"
+      }
+    ]
+  }
+}

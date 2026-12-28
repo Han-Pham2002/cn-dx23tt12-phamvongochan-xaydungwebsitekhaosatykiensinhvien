@@ -6,3 +6,4 @@ Pham Vo Ngoc Han · DX23TT12
 
 - **28/12/2026:** Khởi tạo dự án ReactJS Vite và mẫu biến môi trường Firebase (4 tệp).
 - **28/12/2026:** Thêm stylesheet nền và hàm tiện ích thống kê khảo sát cho giao diện React (4 tệp).
+- **28/12/2026:** Cấu hình kết nối Firebase và bộ dữ liệu mẫu 4 đợt khảo sát sinh viên (3 tệp).

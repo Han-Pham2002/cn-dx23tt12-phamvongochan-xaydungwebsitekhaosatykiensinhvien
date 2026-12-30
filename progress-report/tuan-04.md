@@ -10,3 +10,4 @@ Pham Vo Ngoc Han · DX23TT12
 - **28/12/2026:** Xây dựng tầng dịch vụ dữ liệu hỗ trợ đồng thời Firestore và Demo cục bộ (3 tệp).
 - **29/12/2026:** Hoàn thiện ngữ cảnh xác thực, thanh điều hướng và giao diện đăng nhập (4 tệp).
 - **30/12/2026:** Xây dựng danh sách khảo sát và giao diện làm khảo sát trực tuyến cho sinh viên (2 tệp).
+- **30/12/2026:** Xây dựng phân hệ quản trị đợt khảo sát, câu hỏi và phương án trả lời (2 tệp).

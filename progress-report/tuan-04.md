@@ -11,3 +11,4 @@ Pham Vo Ngoc Han · DX23TT12
 - **29/12/2026:** Hoàn thiện ngữ cảnh xác thực, thanh điều hướng và giao diện đăng nhập (4 tệp).
 - **30/12/2026:** Xây dựng danh sách khảo sát và giao diện làm khảo sát trực tuyến cho sinh viên (2 tệp).
 - **30/12/2026:** Xây dựng phân hệ quản trị đợt khảo sát, câu hỏi và phương án trả lời (2 tệp).
+- **31/12/2026:** Tích hợp biểu đồ Chart.js và chức năng sao lưu, phục hồi JSON cho Admin (3 tệp).

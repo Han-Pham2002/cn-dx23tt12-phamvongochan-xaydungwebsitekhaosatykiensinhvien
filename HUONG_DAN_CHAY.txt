@@ -1,0 +1,42 @@
+========================================================================
+HƯỚNG DẪN CHẠY NHANH WEBSITE KHẢO SÁT Ý KIẾN SINH VIÊN (TVU SURVEY)
+Sinh viên thực hiện: Phạm Võ Ngọc Hân (Lớp DX23TT12)
+Giảng viên hướng dẫn: Nguyễn Hoàng Duy Thiện
+========================================================================
+
+YÊU CẦU MÔI TRƯỜNG:
+- Cài đặt Node.js phiên bản 18 trở lên (https://nodejs.org).
+
+CÁCH 1: CHẠY NHANH 1-CLICK TRÊN WINDOWS (KHUYÊN DÙNG)
+1. Nhấp đúp chuột vào tệp: CHAY_WEB.bat
+2. Lần đầu chạy, script sẽ tự động cài đặt thư viện (npm install).
+3. Trình duyệt tự động mở tại: http://localhost:5173
+
+CÁCH 2: CHẠY BẰNG DÒNG LỆNH (TERMINAL / POWERSHELL)
+1. Mở Terminal tại thư mục khao-sat-sinh-vien
+2. Chạy lần lượt:
+   npm install
+   npm run dev
+3. Mở trình duyệt và truy cập: http://localhost:5173
+
+------------------------------------------------------------------------
+HAI CHẾ ĐỘ HOẠT ĐỘNG LINH HOẠT:
+------------------------------------------------------------------------
+1. CHẾ ĐỘ DEMO CỤC BỘ (Mặc định khi chưa tạo file .env):
+   - Chạy ngay đầy đủ 7 chức năng và 4 đợt khảo sát mẫu cùng biểu đồ Chart.js.
+   - Trên màn hình đăng nhập có sẵn 3 nút ĐĂNG NHẬP NHANH 1-CLICK:
+     * Quản trị viên (Admin): admin@tvu.edu.vn / 123456
+     * Sinh viên 1 (Ngọc Hân): sv01@tvu.edu.vn / 123456
+     * Sinh viên 2 (Minh Khoa): sv02@tvu.edu.vn / 123456
+
+2. CHẾ ĐỘ FIREBASE THẬT (Firebase Authentication + Cloud Firestore):
+   - Sao chép file .env.example thành .env
+   - Điền 6 giá trị VITE_FIREBASE_* lấy từ Firebase Console -> Project Settings
+   - Dán nội dung file setup/firestore.rules vào Firestore Rules trên Firebase Console
+   - Khởi động lại npm run dev -> thanh thông báo trên cùng sẽ chuyển sang màu xanh
+     "Chế độ Firebase Cloud".
+
+KIỂM THỬ TỰ ĐỘNG & BUILD:
+- Chạy kiểm thử chức năng cốt lõi: npm test
+- Kiểm tra bản thử tuần 3:         npm run test:tuan3
+- Biên dịch bản sản phẩm:          npm run build

@@ -13,3 +13,4 @@ Pham Vo Ngoc Han · DX23TT12
 - **30/12/2026:** Xây dựng phân hệ quản trị đợt khảo sát, câu hỏi và phương án trả lời (2 tệp).
 - **31/12/2026:** Tích hợp biểu đồ Chart.js và chức năng sao lưu, phục hồi JSON cho Admin (3 tệp).
 - **01/01/2027:** Bổ sung bộ kiểm thử tự động và tài liệu hướng dẫn sao lưu, phục hồi (3 tệp).
+- **02/01/2027:** Bổ sung kịch bản khởi chạy nhanh và hướng dẫn chạy cục bộ (2 tệp).
